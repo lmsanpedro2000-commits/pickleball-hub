@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic website settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Register | Pickleball Hub</title>
+
+    <!-- Connect the shared stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <!-- Website logo -->
+            <a href="index.html" class="logo">
+                <img src="images/pickleball-logo.webp" alt="Pickleball Hub Logo">
+                <span>Pickleball Hub</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="login.html">Login</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= REGISTRATION FORM ================= -->
+    <main class="auth-container">
+
+        <section class="auth-card">
+
+            <!-- Form heading -->
+            <p class="auth-subtitle">JOIN THE COMMUNITY</p>
+
+            <h1>Create Your Account</h1>
+
+            <p class="auth-description">
+                Register today and start discovering pickleball courts.
+            </p>
+
+
+            <!-- Registration form -->
+            <!-- This is a frontend demonstration form only -->
+            <form action="login.html" method="get">
+
+                <!-- Full name -->
+                <div class="form-group">
+
+                    <label for="fullname">Full Name</label>
+
+                    <input
+                        type="text"
+                        id="fullname"
+                        name="fullname"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Contact number -->
+                <div class="form-group">
+
+                    <label for="contact">Contact Number</label>
+
+                    <input
+                        type="tel"
+                        id="contact"
+                        name="contact"
+                        placeholder="09XX XXX XXXX"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Create a password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Confirm password -->
+                <div class="form-group">
+
+                    <label for="confirm-password">Confirm Password</label>
+
+                    <input
+                        type="password"
+                        id="confirm-password"
+                        name="confirm-password"
+                        placeholder="Confirm your password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Submit button -->
+                <button type="submit" class="auth-button">
+                    Create Account
+                </button>
+
+            </form>
+
+
+            <!-- Link to login page -->
+            <p class="auth-footer">
+
+                Already have an account?
+
+                <a href="login.html">Log In</a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>© 2026 Pickleball Hub</p>
+
+            <p>Find Your Court. Play Your Game.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

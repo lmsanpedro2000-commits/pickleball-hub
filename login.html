@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Basic website settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Pickleball Hub</title>
+
+    <!-- Connect the shared stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="auth-page">
+
+    <!-- ================= HEADER ================= -->
+    <header class="header">
+
+        <div class="container navbar">
+
+            <!-- Website logo -->
+            <a href="index.html" class="logo">
+                <img src="images/pickleball-logo.webp" alt="Pickleball Hub Logo">
+                <span>Pickleball Hub</span>
+            </a>
+
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="index.html">Home</a>
+                <a href="register.html">Register</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= LOGIN FORM ================= -->
+    <main class="auth-container">
+
+        <section class="auth-card">
+
+            <!-- Login heading -->
+            <p class="auth-subtitle">WELCOME BACK</p>
+
+            <h1>Player Login</h1>
+
+            <p class="auth-description">
+                Log in to find courts and manage your bookings.
+            </p>
+
+
+            <!-- Login form -->
+            <!-- Static prototype: no real authentication yet -->
+            <form action="dashboard.html" method="get">
+
+                <!-- Email -->
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Password -->
+                <div class="form-group">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                </div>
+
+
+                <!-- Login button -->
+                <button type="submit" class="auth-button">
+                    Log In
+                </button>
+
+            </form>
+
+
+            <!-- Register link -->
+            <p class="auth-footer">
+
+                Don't have an account?
+
+                <a href="register.html">Register Now</a>
+
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+
+        <div class="container footer-content">
+
+            <p>© 2026 Pickleball Hub</p>
+
+            <p>Find Your Court. Play Your Game.</p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

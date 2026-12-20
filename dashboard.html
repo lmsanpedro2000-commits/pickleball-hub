@@ -1,0 +1,285 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Website settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | Pickleball Hub</title>
+
+    <!-- Shared stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <!-- Logo -->
+        <a href="dashboard.html" class="sidebar-logo">
+            <img src="images/pickleball-logo.webp" alt="Pickleball Hub Logo">
+            <span>Pickleball Hub</span>
+        </a>
+
+        <!-- Sidebar navigation -->
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="sidebar-link active">
+                <span>⌂</span> Dashboard
+            </a>
+
+            <a href="courts.html" class="sidebar-link">
+                <span>▦</span> Find Courts
+            </a>
+
+            <a href="booking.html" class="sidebar-link">
+                <span>＋</span> Book a Court
+            </a>
+
+            <a href="my-booking.html" class="sidebar-link">
+                <span>▤</span> My Bookings
+            </a>
+
+            <a href="profile.html" class="sidebar-link">
+                <span>◎</span> My Profile
+            </a>
+
+        </nav>
+
+        <!-- Logout section -->
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout-link">
+                <span>↪</span> Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="dashboard-main">
+
+        <!-- Top header -->
+        <header class="dashboard-header">
+
+            <div>
+                <p class="dashboard-label">PLAYER PORTAL</p>
+                <h2>Dashboard</h2>
+            </div>
+
+            <div class="player-info">
+
+                <div class="player-avatar">P</div>
+
+                <div>
+                    <p class="player-name">Pickleball Player</p>
+                    <p class="player-role">Member</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- Welcome section -->
+        <section class="welcome-card">
+
+            <div class="welcome-content">
+
+                <p class="welcome-label">WELCOME TO PICKLEBALL HUB</p>
+
+                <h1>Ready for your next game?</h1>
+
+                <p>
+                    Find courts near you, explore available playing
+                    spaces, and plan your next pickleball match.
+                </p>
+
+                <a href="courts.html" class="dashboard-button">
+                    Explore Courts →
+                </a>
+
+            </div>
+
+            <!-- Decorative pickleball -->
+            <div class="welcome-decoration">
+                <div class="big-ball">●</div>
+            </div>
+
+        </section>
+
+        <!-- ================= QUICK STATS ================= -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+
+                <p class="stat-title">My Bookings</p>
+
+                <h2>02</h2>
+
+                <p class="stat-description">Total reservations</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <p class="stat-title">Upcoming Games</p>
+
+                <h2>01</h2>
+
+                <p class="stat-description">Scheduled games</p>
+
+            </div>
+
+            <div class="stat-card">
+
+                <p class="stat-title">Available Courts</p>
+
+                <h2>12</h2>
+
+                <p class="stat-description">Courts to explore</p>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FEATURED COURTS ================= -->
+        <section class="dashboard-section">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="dashboard-label">PLAY SOMEWHERE NEW</p>
+                    <h2>Featured Courts</h2>
+                </div>
+
+                <a href="courts.html" class="view-link">
+                    View All Courts →
+                </a>
+
+            </div>
+
+            <!-- Court cards -->
+            <div class="court-grid">
+
+                <div class="court-card">
+
+                    <div class="court-image court-one">
+                        <span class="court-badge">POPULAR</span>
+                    </div>
+
+                    <div class="court-details">
+
+                        <h3>Green Smash Court</h3>
+
+                        <p class="court-location">Dasmariñas, Cavite</p>
+
+                        <div class="court-bottom">
+
+                            <p class="court-price">
+                                ₱350 <span>/ hour</span>
+                            </p>
+
+                            <a href="booking.html" class="small-book-button">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="court-card">
+
+                    <div class="court-image court-two">
+                        <span class="court-badge">NEW</span>
+                    </div>
+
+                    <div class="court-details">
+
+                        <h3>Neon Play Arena</h3>
+
+                        <p class="court-location">Imus, Cavite</p>
+
+                        <div class="court-bottom">
+
+                            <p class="court-price">
+                                ₱400 <span>/ hour</span>
+                            </p>
+
+                            <a href="booking.html" class="small-book-button">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= UPCOMING BOOKING ================= -->
+        <section class="dashboard-section">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="dashboard-label">YOUR NEXT GAME</p>
+                    <h2>Upcoming Booking</h2>
+                </div>
+
+                <a href="my-booking.html" class="view-link">
+                    My Bookings →
+                </a>
+
+            </div>
+
+            <div class="booking-preview">
+
+                <div class="booking-date">
+
+                    <p>DEC</p>
+
+                    <h2>25</h2>
+
+                </div>
+
+                <div class="booking-info">
+
+                    <h3>Green Smash Court</h3>
+
+                    <p>10:00 AM - 11:00 AM</p>
+
+                    <p>Dasmariñas, Cavite</p>
+
+                </div>
+
+                <div class="booking-status">
+                    Confirmed
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= FOOTER ================= -->
+        <footer class="dashboard-footer">
+
+            <p>© 2026 Pickleball Hub</p>
+
+            <p>Find Your Court. Play Your Game.</p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>

@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bookings | Pickleball Hub</title>
+
+    <!-- Connect the main website stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+
+        <a href="dashboard.html" class="logo">
+            <img src="images/pickleball-logo.webp" alt="Pickleball Hub Logo">
+            <span>Pickleball Hub</span>
+        </a>
+
+        <nav class="sidebar-nav">
+            <a href="dashboard.html" class="sidebar-link">Dashboard</a>
+            <a href="courts.html" class="sidebar-link">Find Courts</a>
+            <a href="booking.html" class="sidebar-link">Book a Court</a>
+            <a href="my-booking.html" class="sidebar-link active">My Bookings</a>
+            <a href="profile.html" class="sidebar-link">My Profile</a>
+        </nav>
+
+        <div class="sidebar-footer">
+            <a href="index.html" class="sidebar-link">Logout</a>
+        </div>
+
+    </aside>
+
+    <!-- Main Content -->
+    <main class="dashboard-main">
+
+        <!-- Page Header -->
+        <header class="dashboard-header">
+            <div>
+                <h1>My Bookings</h1>
+                <p>Manage and view your pickleball court reservations.</p>
+            </div>
+
+            <a href="booking.html" class="search-button">
+                + Book a Court
+            </a>
+        </header>
+
+        <!-- Booking Summary -->
+        <section class="stats-grid">
+
+            <div class="stat-card">
+                <p>Total Bookings</p>
+                <h2>3</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Upcoming Bookings</p>
+                <h2>2</h2>
+            </div>
+
+            <div class="stat-card">
+                <p>Completed Bookings</p>
+                <h2>1</h2>
+            </div>
+
+        </section>
+
+        <!-- Booking List -->
+        <section class="booking-list-section">
+
+            <h2>Reservation History</h2>
+
+            <!-- Booking 1 -->
+            <div class="my-booking-card">
+
+                <div class="my-booking-info">
+                    <h3>Green Smash Court</h3>
+                    <p>Dasmariñas, Cavite</p>
+                    <p>Date: December 23, 2026</p>
+                    <p>Time: 9:00 AM - 10:00 AM</p>
+                    <p>Duration: 1 Hour</p>
+                    <p>Players: 4</p>
+                    <h4>₱350.00</h4>
+                </div>
+
+                <div class="booking-status">
+                    <span class="status-confirmed">Confirmed</span>
+                    <a href="courts.html" class="view-button">View Court</a>
+                </div>
+
+            </div>
+
+            <!-- Booking 2 -->
+            <div class="my-booking-card">
+
+                <div class="my-booking-info">
+                    <h3>Neon Play Arena</h3>
+                    <p>Imus, Cavite</p>
+                    <p>Date: December 26, 2026</p>
+                    <p>Time: 2:00 PM - 4:00 PM</p>
+                    <p>Duration: 2 Hours</p>
+                    <p>Players: 4</p>
+                    <h4>₱800.00</h4>
+                </div>
+
+                <div class="booking-status">
+                    <span class="status-pending">Pending</span>
+                    <a href="courts.html" class="view-button">View Court</a>
+                </div>
+
+            </div>
+
+            <!-- Booking 3 -->
+            <div class="my-booking-card">
+
+                <div class="my-booking-info">
+                    <h3>Community Pickleball Court</h3>
+                    <p>General Trias, Cavite</p>
+                    <p>Date: December 15, 2026</p>
+                    <p>Time: 4:00 PM - 5:00 PM</p>
+                    <p>Duration: 1 Hour</p>
+                    <p>Players: 2</p>
+                    <h4>₱250.00</h4>
+                </div>
+
+                <div class="booking-status">
+                    <span class="status-completed">Completed</span>
+                    <a href="courts.html" class="view-button">View Court</a>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Page Footer -->
+        <footer class="dashboard-footer">
+            <p>&copy; 2026 Pickleball Hub. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>

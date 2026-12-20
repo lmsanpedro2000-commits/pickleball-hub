@@ -1,0 +1,327 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Website settings -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Find Courts | Pickleball Hub</title>
+
+    <!-- Shared stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="dashboard-page">
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+
+        <a href="dashboard.html" class="sidebar-logo">
+            <img src="images/pickleball-logo.webp" alt="Pickleball Hub Logo">
+            <span>Pickleball Hub</span>
+        </a>
+
+        <nav class="sidebar-nav">
+
+            <a href="dashboard.html" class="sidebar-link">
+                <span>🏠</span> Dashboard
+            </a>
+
+            <a href="courts.html" class="sidebar-link active">
+                <span>▦</span> Find Courts
+            </a>
+
+            <a href="booking.html" class="sidebar-link">
+                <span>+</span> Book a Court
+            </a>
+
+            <a href="my-booking.html" class="sidebar-link">
+                <span>▣</span> My Bookings
+            </a>
+
+            <a href="profile.html" class="sidebar-link">
+                <span>◉</span> My Profile
+            </a>
+
+        </nav>
+
+        <div class="sidebar-bottom">
+
+            <a href="index.html" class="sidebar-link logout-link">
+                <span>↪</span> Logout
+            </a>
+
+        </div>
+
+    </aside>
+
+    <!-- ================= MAIN CONTENT ================= -->
+    <main class="dashboard-main">
+
+        <!-- Page header -->
+        <header class="dashboard-header">
+
+            <div>
+                <p class="dashboard-label">EXPLORE PLAYING SPACES</p>
+                <h2>Find Pickleball Courts</h2>
+            </div>
+
+            <div class="player-info">
+
+                <div class="player-avatar">P</div>
+
+                <div>
+                    <p class="player-name">Pickleball Player</p>
+                    <p class="player-role">Member</p>
+                </div>
+
+            </div>
+
+        </header>
+
+        <!-- ================= SEARCH SECTION ================= -->
+        <section class="court-search">
+
+            <div class="search-heading">
+
+                <h2>Find Your Perfect Court</h2>
+
+                <p>
+                    Explore locations and discover a court for your next game.
+                </p>
+
+            </div>
+
+            <!-- Static search form for frontend demonstration -->
+            <form action="#" method="get" class="search-form">
+
+                <div class="search-field">
+
+                    <label for="location">Location</label>
+
+                    <input
+                        type="text"
+                        id="location"
+                        name="location"
+                        placeholder="Enter city or area"
+                    >
+
+                </div>
+
+                <div class="search-field">
+
+                    <label for="court-type">Court Type</label>
+
+                    <select id="court-type" name="court-type">
+
+                        <option value="">All Court Types</option>
+
+                        <option value="indoor">Indoor</option>
+
+                        <option value="outdoor">Outdoor</option>
+
+                    </select>
+
+                </div>
+
+                <div class="search-field">
+
+                    <label for="price">Maximum Price</label>
+
+                    <select id="price" name="price">
+
+                        <option value="">Any Price</option>
+
+                        <option value="300">₱300 / hour</option>
+
+                        <option value="400">₱400 / hour</option>
+
+                        <option value="500">₱500 / hour</option>
+
+                    </select>
+
+                </div>
+
+                <button type="submit" class="search-button">
+                    Search Courts
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- ================= COURT LIST ================= -->
+        <section class="dashboard-section">
+
+            <div class="section-header">
+
+                <div>
+                    <p class="dashboard-label">AVAILABLE LOCATIONS</p>
+                    <h2>Explore Courts</h2>
+                </div>
+
+                <p class="court-count">3 Courts Found</p>
+
+            </div>
+
+            <div class="court-grid">
+
+                <!-- COURT 1 -->
+                <div class="court-card">
+
+                    <div class="court-image court-one">
+
+                        <span class="court-badge">POPULAR</span>
+
+                    </div>
+
+                    <div class="court-details">
+
+                        <h3>Green Smash Court</h3>
+
+                        <p class="court-location">
+                            Dasmariñas, Cavite
+                        </p>
+
+                        <p class="court-description">
+                            A spacious outdoor court perfect for
+                            casual games and friendly matches.
+                        </p>
+
+                        <div class="court-features">
+
+                            <span>Outdoor</span>
+
+                            <span>Parking Available</span>
+
+                        </div>
+
+                        <div class="court-bottom">
+
+                            <p class="court-price">
+                                ₱350 <span>/ hour</span>
+                            </p>
+
+                            <a href="booking.html" class="small-book-button">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- COURT 2 -->
+                <div class="court-card">
+
+                    <div class="court-image court-two">
+
+                        <span class="court-badge">NEW</span>
+
+                    </div>
+
+                    <div class="court-details">
+
+                        <h3>Neon Play Arena</h3>
+
+                        <p class="court-location">
+                            Imus, Cavite
+                        </p>
+
+                        <p class="court-description">
+                            A modern indoor playing area designed
+                            for comfortable and competitive games.
+                        </p>
+
+                        <div class="court-features">
+
+                            <span>Indoor</span>
+
+                            <span>Changing Area</span>
+
+                        </div>
+
+                        <div class="court-bottom">
+
+                            <p class="court-price">
+                                ₱400 <span>/ hour</span>
+                            </p>
+
+                            <a href="booking.html" class="small-book-button">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- COURT 3 -->
+                <div class="court-card">
+
+                    <div class="court-image court-three">
+
+                        <span class="court-badge">BUDGET FRIENDLY</span>
+
+                    </div>
+
+                    <div class="court-details">
+
+                        <h3>Community Pickleball Court</h3>
+
+                        <p class="court-location">
+                            General Trias, Cavite
+                        </p>
+
+                        <p class="court-description">
+                            An affordable court for beginners,
+                            friends, and recreational players.
+                        </p>
+
+                        <div class="court-features">
+
+                            <span>Outdoor</span>
+
+                            <span>Beginner Friendly</span>
+
+                        </div>
+
+                        <div class="court-bottom">
+
+                            <p class="court-price">
+                                ₱250 <span>/ hour</span>
+                            </p>
+
+                            <a href="booking.html" class="small-book-button">
+                                Book Now
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Footer -->
+        <footer class="dashboard-footer">
+
+            <p>© 2026 Pickleball Hub</p>
+
+            <p>Find Your Court. Play Your Game.</p>
+
+        </footer>
+
+    </main>
+
+</body>
+
+</html>
+
